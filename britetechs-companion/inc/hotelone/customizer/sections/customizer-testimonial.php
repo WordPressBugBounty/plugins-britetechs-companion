@@ -88,7 +88,7 @@ function bc_customizer_testimonial( $wp_customize ){
 			array(
 				'sanitize_callback' => 'hotelone_sanitize_repeatable_data_field',
 				'transport' => 'refresh', // refresh or postMessage
-				'default' => $hotelone_options_default['hotelone_testimonial_items'],
+				'default' => bc_testimonial_default_data(),
 				'priority'    => 6,
 			) );
 			$wp_customize->add_control(

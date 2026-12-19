@@ -7,7 +7,7 @@ if ( !function_exists( 'bc_hp_room' ) ) :
 		$room_title    = get_theme_mod( 'hotelone_room_title', $hotelone_options_default['hotelone_room_title']);
 		$room_subtitle = get_theme_mod( 'hotelone_room_subtitle', $hotelone_options_default['hotelone_room_subtitle']);
 		$roomlayout    = get_theme_mod( 'hotelone_room_layout', $hotelone_options_default['hotelone_room_layout']);
-		$page_ids = hotelone_lite_get_section_rooms_data();
+		$page_ids = bc_get_section_rooms_data();
 
 		if( ! $disable_room ){
 		?>

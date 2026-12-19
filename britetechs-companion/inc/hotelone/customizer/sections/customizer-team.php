@@ -112,7 +112,7 @@ function bc_customizer_team( $wp_customize ){
 			array(
 				'sanitize_callback' => 'hotelone_sanitize_repeatable_data_field',
 				'transport' => 'refresh', // refresh or postMessage
-				'default'           => $hotelone_options_default['hotelone_team_members'],
+				'default'           => bc_team_default_data(),
 				'priority'    => 7,
 			) );
 			$wp_customize->add_control(new HotelOne_Customize_Repeatable_Control($wp_customize,'hotelone_team_members',
@@ -122,7 +122,7 @@ function bc_customizer_team( $wp_customize ){
 						'section'       => 'hotelone_team_section',
 						'live_title_id' => 'name', // apply for unput text and textarea only
 						'title_format'  => esc_html__( '[live_title]', 'britetechs-companion'), // [live_title]
-						'max_item'      => 3,
+						'max_item'      => 4,
 						'limited_msg' 	=> hotelone_upgrade_pro_msg(),
 						'fields'    => array(
 							'image' => array(

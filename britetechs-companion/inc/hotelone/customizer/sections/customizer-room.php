@@ -109,7 +109,7 @@ function hotelone_customizer_room( $wp_customize ){
 			array(
 				'sanitize_callback' => 'hotelone_sanitize_repeatable_data_field',
 				'transport' => 'refresh', // refresh or postMessage
-				'default' => $hotelone_options_default['hotelone_room'],
+				'default' => bc_room_default_data(),
 				'priority'    => 7,
 			) );
 			$wp_customize->add_control(new HotelOne_Customize_Repeatable_Control($wp_customize,'hotelone_room',

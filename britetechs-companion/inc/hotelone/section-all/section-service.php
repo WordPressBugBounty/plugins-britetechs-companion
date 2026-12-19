@@ -8,7 +8,7 @@ if ( !function_exists( 'bc_hp_service' ) ) :
 		$layout = intval( get_theme_mod( 'hotelone_service_layout', $hotelone_options_default['hotelone_service_layout']) );
 		$services_mbtn_text = get_theme_mod( 'hotelone_services_mbtn_text', $hotelone_options_default['hotelone_services_mbtn_text']);
 		$services_mbtn_url = get_theme_mod( 'hotelone_services_mbtn_url', $hotelone_options_default['hotelone_services_mbtn_url']);
-		$page_ids =  hotelone_lite_get_section_services_data();
+		$page_ids =  bc_get_section_services_data();
 
 		if( ! $disable_service ){
 		?>

@@ -1,5 +1,18 @@
 <?php
 
+if( ! function_exists('bc_hotelone_default_options') ){
+    function bc_hotelone_default_options( $old_data ){
+        $data = array(
+            'hotelone_calltoaction_bgimage' => bc_plugin_url . '/inc/hotelone/img/callout-bg.jpg',
+			'hotelone_testimonial_bgimage' => bc_plugin_url . '/inc/hotelone/img/testimonial-bg.jpg',
+        );
+
+        $data = array_merge( $old_data, $data );
+        return $data;
+    }
+    add_filter('hotelone_reset_data','bc_hotelone_default_options', 20);
+}
+
 function bc_hotelone_theme_init(){
 	include('theme-functions.php');
 
@@ -33,8 +46,8 @@ add_action('init','bc_hotelone_theme_init');
 // Demo importing
 function bc_hotelone_plugin_page_setup( $default_settings ) {
 	$default_settings['parent_slug'] = 'themes.php';
-	$default_settings['page_title']  = esc_html__( 'Hotelone Data' , 'bc' );
-	$default_settings['menu_title']  = esc_html__( 'Import Demo Data' , 'bc' );
+	$default_settings['page_title']  = esc_html__( 'Hotelone Data' , 'britetechs-companion' );
+	$default_settings['menu_title']  = esc_html__( 'Import Demo Data' , 'britetechs-companion' );
 	$default_settings['capability']  = 'import';
 	$default_settings['menu_slug']   = 'one-click-demo-import';
 	return $default_settings;
@@ -87,7 +100,7 @@ function bc_hotelone_demo_content_files() {
 			'import_customizer_file_url' => bc_plugin_url.'inc/hotelone/demo/theme-customizer.dat',
 
 			'import_preview_image_url' => bc_plugin_url. 'inc/hotelone/demo/screenshot.png',
-			'import_notice'              => __( 'Now click on the bottom button to import theme data, After you import this demo, Enjoy the theme.', 'bc' ),
+			'import_notice'              => __( 'Now click on the bottom button to import theme data, After you import this demo, Enjoy the theme.', 'britetechs-companion' ),
 			'preview_url' => '//www.britetechs.com/demo/themes/hotelone-pro/',
 		)
 	);

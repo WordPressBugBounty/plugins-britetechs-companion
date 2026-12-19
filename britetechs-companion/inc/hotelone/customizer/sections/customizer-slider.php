@@ -30,7 +30,7 @@ function hotelone_customizer_slider( $wp_customize ){
 				'sanitize_callback' => 'hotelone_sanitize_repeatable_data_field',
 				'transport' => 'refresh', // refresh or postMessage
 				'priority'    => 10,
-				'default' => $hotelone_options_default['hotelone_slider_images'],
+				'default' => bc_slider_default_data(),
 			) );
 			$wp_customize->add_control(new HotelOne_Customize_Repeatable_Control($wp_customize,'hotelone_slider_images',
 					array(

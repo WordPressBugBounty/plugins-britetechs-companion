@@ -3,7 +3,7 @@ if ( !function_exists( 'bc_hp_slider' ) ) :
 	function bc_hp_slider(){
 		global $hotelone_options_default;
 		$disable_slider = get_theme_mod('hotelone_slider_disable',$hotelone_options_default['hotelone_slider_disable']);
-		$images = hotelone_homepage_slider_data();
+		$images = bc_get_section_slider_data();
 		
 		if( ! $disable_slider ){
 		?>
